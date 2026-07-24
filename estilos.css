@@ -1,0 +1,85 @@
+
+body {
+  background-color: #F6F5FB;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #201A33;
+}
+ 
+/* ---------- Navbar ---------- */
+.navbar {
+  background-color: #4B2A9E;
+}
+ 
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+ 
+.nav-link.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+ 
+/* ---------- Carrusel ---------- */
+.carrusel-img {
+  height: 420px;
+  object-fit: cover;
+  filter: brightness(0.75);
+}
+ 
+/* ---------- Tarjetas de beneficios (index) ---------- */
+.tarjeta-beneficio {
+  border: none;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+}
+ 
+.icono-marca {
+  color: #6C3CE0;
+}
+ 
+/* ---------- Footer ---------- */
+.pie-pagina {
+  background-color: #201A33;
+}
+ 
+/* ---------- Botones principales ---------- */
+.btn-pz {
+  background-color: #6C3CE0;
+  color: #fff;
+  border: none;
+}
+ 
+.btn-pz:hover {
+  background-color: #4B2A9E;
+  color: #fff;
+}
+ 
+/* ---------- nosotros.html: bloque con scroll ---------- */
+.scrollspy-contenido {
+  height: 320px;
+  overflow-y: scroll;
+  padding-right: 10px;
+}
+ 
+.list-group-item.active {
+  background-color: #6C3CE0;
+  border-color: #6C3CE0;
+}
+ 
+/* ---------- blog.html: cards horizontales ---------- */
+.tarjeta-blog-img {
+  width: 100%;
+  max-width: 260px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px 0 0 6px;
+}
+ 
+@media (max-width: 767px) {
+  .tarjeta-blog-img {
+    max-width: 100%;
+    border-radius: 6px 6px 0 0;
+  }
+}
+ 

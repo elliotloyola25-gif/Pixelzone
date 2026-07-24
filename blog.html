@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelZone - Blog</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-controller me-2"></i>PixelZone</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">Más</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item active" href="blog.html">Blog</a></li>
+              <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <h1>Nuestro Blog Gamer</h1>
+      <p class="text-muted">Noticias, reseñas y guías del mundo de los videojuegos.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- ===================== ARTÍCULOS (cards horizontales) ===================== -->
+      <div class="col-12 col-lg-8">
+
+        <div class="card mb-4 flex-md-row">
+          <img src="https://picsum.photos/id/180/300/220" class="card-img-left tarjeta-blog-img" alt="Artículo 1">
+          <div class="card-body">
+            <h5 class="card-title">Los 5 lanzamientos más esperados del año</h5>
+            <p class="card-text text-muted">Un repaso a los títulos que más expectativa han generado
+              entre la comunidad gamer para los próximos meses.</p>
+            <small class="text-muted">Publicado el 15 de octubre, 2026</small>
+          </div>
+        </div>
+
+        <div class="card mb-4 flex-md-row">
+          <img src="https://picsum.photos/id/183/300/220" class="card-img-left tarjeta-blog-img" alt="Artículo 2">
+          <div class="card-body">
+            <h5 class="card-title">Guía para armar tu primer setup gamer</h5>
+            <p class="card-text text-muted">Consejos prácticos para elegir consola, monitor y
+              accesorios sin gastar de más.</p>
+            <small class="text-muted">Publicado el 1 de noviembre, 2026</small>
+          </div>
+        </div>
+
+        <div class="card mb-4 flex-md-row">
+          <img src="https://picsum.photos/id/190/300/220" class="card-img-left tarjeta-blog-img" alt="Artículo 3">
+          <div class="card-body">
+            <h5 class="card-title">¿Consola o PC? Ventajas de cada una</h5>
+            <p class="card-text text-muted">Comparamos ambas opciones según presupuesto,
+              comodidad y catálogo de juegos disponible.</p>
+            <small class="text-muted">Publicado el 10 de noviembre, 2026</small>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ===================== SIDEBAR CON BADGES ===================== -->
+      <div class="col-12 col-lg-4">
+        <div class="card p-3 mb-4">
+          <h5>Categorías Populares</h5>
+          <ul class="list-unstyled mt-3">
+            <li class="d-flex justify-content-between mb-2">
+              Lanzamientos <span class="badge text-bg-primary rounded-pill">14</span>
+            </li>
+            <li class="d-flex justify-content-between mb-2">
+              Guías y Tips <span class="badge text-bg-primary rounded-pill">9</span>
+            </li>
+            <li class="d-flex justify-content-between mb-2">
+              Reseñas <span class="badge text-bg-primary rounded-pill">21</span>
+            </li>
+            <li class="d-flex justify-content-between">
+              Ofertas <span class="badge text-bg-primary rounded-pill">6</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card p-3">
+          <h5>Sobre Nosotros</h5>
+          <p class="text-muted mb-0">Somos un equipo apasionado por los videojuegos,
+            dedicado a compartir contenido útil para toda la comunidad gamer.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="text-light py-4 pie-pagina">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">PixelZone &copy; 2026 - Tienda de Videojuegos</p>
+      <div class="fs-5">
+        <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light me-3"><i class="bi bi-youtube"></i></a>
+        <a href="#" class="text-light"><i class="bi bi-discord"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
